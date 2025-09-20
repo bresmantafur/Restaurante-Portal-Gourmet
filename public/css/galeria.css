@@ -1,0 +1,110 @@
+body.galeria {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #000;
+}
+
+.galeria-contenido {
+  max-width: 1200px;
+  margin: auto;
+  padding-top: 120px;
+  padding-bottom: 60px;
+}
+
+.galeria-contenido h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #f5c518; /* Dorado */
+}
+
+/* Contenedor de la galería */
+#contenedorGaleria {
+  display: flex;               /* organiza en fila */
+  flex-wrap: wrap;             /* permite que bajen cuando no hay espacio */
+  justify-content: center;     /* centra horizontalmente */
+  gap: 15px;                   /* espacio entre imágenes */
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Cada imagen/tarjeta */
+.plato {
+  background: #111;
+  border-radius: 8px;
+  padding: 8px;
+  text-align: center;
+  transition: transform 0.2s ease;
+  width: 250px;   /* ancho fijo de cada imagen */
+}
+
+.plato:hover {
+  transform: scale(1.03);
+}
+
+.plato img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #800000;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.plato img:hover {
+  transform: scale(1.05);
+}
+
+/* --- Lightbox --- */
+.lightbox {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  top: 0; left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.85);
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  backdrop-filter: blur(2px);
+}
+
+.lightbox-img {
+  max-width: 90%;
+  max-height: 80%;
+  border: 4px solid #800000;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+/* Botón cerrar */
+.cerrar {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  font-size: 2.5rem;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Flechas navegación */
+.nav {
+  position: absolute;
+  top: 50%;
+  font-size: 3rem;
+  color: #fff;
+  cursor: pointer;
+  user-select: none;
+  transition: 0.3s;
+}
+
+.flecha.izq { left: 30px; }
+.flecha.der { right: 30px; }
+
+.nav:hover {
+  color: #d4af37;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Galería | El Portal Gourmet</title>
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/galeria.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body class="galeria">
+
+  <div id="header"></div>
+
+  <main class="galeria-contenido">
+    <h2><i class="fas fa-camera-retro"></i> Nuestra Galería</h2>
+    <div id="contenedorGaleria"></div>
+  </main>
+
+
+    <div id="lightbox" class="lightbox" onclick="cerrarLightbox()">
+    <span class="cerrar">&times;</span>
+    <img id="lightbox-img" class="lightbox-img" src="" alt="Imagen ampliada">
+    <span class="nav flecha izq" onclick="navegar(-1, event)">&#10094;</span>
+    <span class="nav flecha der" onclick="navegar(1, event)">&#10095;</span>
+    </div>
+
+
+  <div id="footer"></div>
+
+    <script src="/js/include.js"></script>
+    <script src="/js/galeria.js"></script>
+    <script>
+    includeHTML("header", "/header.html");
+    includeHTML("footer", "/footer.html");
+    </script>
+    
+    <script src="/socket.io/socket.io.js"></script>
+</body>
+</html>

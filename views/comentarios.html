@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Comentarios - El Portal Gourmet</title>
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/comentarios.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="/js/include.js" defer></script>
+</head>
+<body class="comentarios">
+    
+
+  <!-- Header -->
+    <div id="header"></div>
+
+  <main class="contenedor-comentarios">
+    <section class="formulario">
+      <h2>Déjanos tu comentario</h2>
+      <form id="formComentario">
+        <input type="text" name="nombre" placeholder="Tu nombre" required />
+        <textarea name="mensaje" placeholder="Escribe tu comentario..." rows="4" required></textarea>
+        <button type="submit"><i class="fas fa-paper-plane"></i> Enviar</button>
+      </form>
+    </section>
+
+    <section class="lista-comentarios">
+      <h2>Lo que dicen nuestros clientes</h2>
+      <div id="comentariosContainer">
+        <!-- Comentarios cargados aquí -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+  <div id="comentarios-lista"></div>
+  <script src="/js/comentarios.js"></script>
+  <script src="/socket.io/socket.io.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>El Portal Gourmet</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/inicio.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+</head>
+<body class="inicio">
+
+  <div id="header"></div>
+
+    <section class="bienvenida">
+        <h2>Bienvenido a una experiencia gourmet</h2>
+        <p>En El Portal Gourmet fusionamos elegancia y sabor para brindarte una experiencia culinaria inolvidable.</p>
+        <a href="/menu" class="btn">
+          <i class="fas fa-utensils"></i> Explora el Menú
+        </a>
+      </section>
+
+      <section class="video-presentacion">
+      <h2>Conoce nuestro espacio</h2>
+      <video controls>
+        <source src="videos/fondo.mp4" type="video/mp4" />
+        Tu navegador no soporta el video.
+      </video>
+    </section>
+
+
+  <div id="footer"></div>
+
+<script src="/js/include.js"></script>
+<script>
+  includeHTML("header", "/header.html");
+  includeHTML("footer", "/footer.html");
+</script>
+<script src="/socket.io/socket.io.js"></script>
+</body>
+</html>

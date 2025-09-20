@@ -1,0 +1,141 @@
+body.comentarios {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #000;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+body.comentarios::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  filter: brightness(0.3);
+  z-index: -1;
+}
+
+.contenedor-comentarios {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 120px 20px 40px; /* agrega espacio arriba para el header */
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.formulario {
+  width: 100%;
+  max-width: 700px;
+  margin-bottom: 40px;
+}
+
+.lista-comentarios {
+  width: 100%;
+  max-width: 700px;
+}
+
+.formulario h2,
+.lista-comentarios h2 {
+  text-align: center;
+  color: #d4af37;
+  margin-bottom: 20px;
+}
+
+form#formComentario {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 25px;
+  border-radius: 12px;
+  border: 2px solid #800000;
+  box-shadow: 0 0 10px rgba(128, 0, 0, 0.4);
+}
+
+form input,
+form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1em;
+  background-color: #222;
+  color: #fff;
+  resize: none;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+  color: #aaa;
+}
+
+form button {
+  padding: 12px;
+  font-size: 1.1em;
+  font-weight: bold;
+  background-color: #800000;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, box-shadow 0.3s;
+}
+
+form button:hover {
+  background-color: #a00000;
+  color: #d4af37;
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+.comentario {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-left: 4px solid #800000;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(128, 0, 0, 0.2);
+  animation: aparecer 0.5s ease-out;
+  transition: transform 0.3s;
+}
+
+.comentario strong {
+  color: #d4af37;
+}
+
+.comentario p {
+  margin-top: 8px;
+  color: #ddd;
+}
+
+.comentario:hover {
+  transform: scale(1.01);
+  box-shadow: 0 0 12px rgba(212, 175, 55, 0.3);
+}
+
+@keyframes aparecer {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Footer siempre abajo */
+#footer {
+  margin-top: auto;
+}

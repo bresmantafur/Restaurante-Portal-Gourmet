@@ -1,0 +1,92 @@
+/* public/css/inicio.css */
+
+/* Fondo general de la página de inicio */
+body.inicio {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Segoe UI', sans-serif;
+  z-index: 1;
+}
+
+
+body.inicio::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: url('/images/fondos/fondo-restaura.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  filter: brightness(0.3); /* oscurecimiento bonito */
+  z-index: -1;
+}
+
+
+/* Sección de bienvenida */
+.bienvenida {
+  flex-grow: 1;
+  padding: 140px 20px 50px;
+  text-align: center;
+}
+
+.bienvenida h2 {
+  font-size: 2.2em;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.bienvenida p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 1.2em;
+  line-height: 1.6;
+  color: #dddddd;
+}
+
+/* Sección de presentación con video */
+.video-presentacion {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.video-presentacion h2 {
+  font-size: 2em;
+  margin-bottom: 1.5rem;
+  color: #ffffff;
+}
+
+.video-presentacion video {
+  width: 90%;
+  max-width: 800px;
+  border: 4px solid #800000;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(128, 0, 0, 0.5);
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #800000; /* vino tinto */
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(128, 0, 0, 0.4);
+}
+
+.btn:hover {
+  background-color: #a00000;
+  color: #d4af37; /* dorado claro al pasar */
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.4); /* brillo dorado */
+}
+.btn i {
+  margin-right: 0.5rem;
+}

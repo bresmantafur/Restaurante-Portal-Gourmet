@@ -1,0 +1,364 @@
+/* ===== BODY GENERAL ===== */
+body.admin {
+  background: #000;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  padding-top: 120px; /* espacio para el header fijo */
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* CONTENEDOR GENERAL */
+.admin-container {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid #800000;
+  border-radius: 16px;
+  box-shadow: 0 0 25px rgba(128, 0, 0, 0.5);
+  padding: 40px 30px;
+  max-width: 900px;
+  width: 95%;
+  margin: 50px auto;
+
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* TÍTULO */
+.admin-container h1 {
+  text-align: center;
+  color: #d4af37;
+  font-size: 2rem;
+  margin: 0;
+}
+
+/* LOGIN FORM DENTRO DEL CONTENEDOR */
+#loginForm {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 35px 25px;
+  border-radius: 14px;
+  box-shadow: 0 0 15px rgba(128, 0, 0, 0.4);
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border: 1px solid #800000;
+}
+
+#loginForm input {
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: none;
+  background-color: #222;
+  color: white;
+  width: 100%;
+}
+
+#loginForm button {
+  padding: 12px;
+  font-size: 1rem;
+  background-color: #800000;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#loginForm button:hover {
+  background-color: #a00000;
+}
+
+
+@media (max-width: 480px) {
+  #loginForm {
+    padding: 30px 20px;
+  }
+
+  #loginForm input,
+  #loginForm button {
+    font-size: 1em;
+    padding: 12px;
+  }
+}
+
+/* ===== HEADER ===== */
+.admin-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #800000;
+  padding: 20px;
+  color: white;
+  text-align: center;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+.admin-header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+.admin-header nav {
+  margin-top: 10px;
+}
+
+.admin-header nav a {
+  margin: 0 15px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.admin-header nav a:hover {
+  color: #d4af37;
+}
+
+/* ===== FOOTER ===== */
+.admin-footer {
+  background-color: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  font-size: 0.9em;
+  border-top: 1px solid #800000;
+
+  margin-top: auto;
+}
+
+/* BOTONES DE NAVEGACIÓN DEL PANEL */
+.admin-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.admin-nav button {
+  background-color: #800000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-nav button:hover {
+  background-color: #a00000;
+  color: #d4af37;
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+}
+
+/* SECCIONES INTERNAS DEL PANEL */
+.admin-section {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 4px solid #800000;
+  box-shadow: 0 0 10px rgba(128, 0, 0, 0.2);
+}
+
+.admin-section.active {
+  display: block;
+}
+
+/* ===== PANEL DE MENÚ ===== */
+#formPlato {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+  background-color: rgba(255,255,255,0.03);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+#formPlato input,
+#formPlato button,
+#formPlato select {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 1em;
+  background-color: #222;
+  color: white;
+}
+
+
+#formPlato button {
+  background-color: #800000;
+  color: white;
+  cursor: pointer;
+}
+
+#formPlato button:hover {
+  background-color: #a00000;
+}
+
+.menu-formulario {
+  position: sticky;
+  top: 20px;
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 10px;
+  z-index: 10;
+  margin-bottom: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.menu-lista {
+  margin-top: 10px;
+  padding-bottom: 60px;
+  max-height: none;
+}
+
+.menu-lista .plato {
+  background: #111;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(128, 0, 0, 0.3);
+}
+
+/* PLATOS */
+.plato {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 15px;
+  border-left: 4px solid #a00000;
+  border-radius: 8px;
+  color: #eee;
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.plato h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #d4af37;
+}
+
+.plato p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+}
+
+.plato .acciones {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  gap: 5px;
+}
+
+
+.plato .acciones button {
+  background-color: #a00000;
+  border: none;
+  color: white;
+  padding: 5px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .admin-container {
+    padding: 30px 20px;
+  }
+
+  #loginForm {
+    padding: 25px 20px;
+  }
+
+  .admin-nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .plato {
+    padding-right: 60px;
+  }
+
+  .plato .acciones {
+    top: auto;
+    bottom: 10px;
+  }
+}
+
+/* SELECT */
+form select {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1em;
+  background-color: #222;
+  color: #fff;
+}
+
+/* SELECT */
+form select:focus {
+  outline: none;
+  border: 2px solid #800000;
+  background-color: #111;
+}
+
+form select option {
+  background-color: #222;
+  color: white;
+}
+/* UTILIDAD */
+.hidden {
+  display: none;
+}
+
+.galeria-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.galeria-lista .foto-item {
+  background: #111;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+}
+
+.galeria-lista img {
+  max-width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+.galeria-lista button.eliminar {
+  background: #c00;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.galeria-lista button.eliminar:hover {
+  background: #900;
+}
